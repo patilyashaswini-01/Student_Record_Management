@@ -1,0 +1,148 @@
+:root {
+    --app-primary: #285d91;
+    --app-primary-dark: #204c78;
+    --app-accent: #dceaf5;
+    --app-background: #f4f7fa;
+    --app-text: #243447;
+    --app-muted: #68798a;
+    --app-border: #dce3ea;
+}
+
+body {
+    background: var(--app-background);
+    color: var(--app-text);
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.navbar {
+    background: var(--app-primary) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.navbar-brand {
+    letter-spacing: 0.01em;
+}
+
+.navbar .nav-link {
+    color: rgba(255, 255, 255, 0.88);
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus,
+.navbar-brand:hover,
+.navbar-brand:focus {
+    color: #ffffff;
+}
+
+main.container {
+    max-width: 1180px;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--app-text);
+}
+
+.card {
+    border: 1px solid var(--app-border);
+    border-radius: 0.65rem;
+    box-shadow: 0 0.25rem 0.75rem rgba(36, 52, 71, 0.06);
+}
+
+.card-header {
+    border-bottom: 1px solid var(--app-border);
+}
+
+.table-responsive {
+    border-radius: 0.65rem;
+}
+
+.table {
+    --bs-table-bg: #ffffff;
+    --bs-table-striped-bg: #f8fafc;
+    --bs-table-hover-bg: #eef4f8;
+    border-color: var(--app-border);
+}
+
+.table thead th {
+    background: #eef3f7;
+    color: #415466;
+    border-bottom: 1px solid var(--app-border);
+    font-size: 0.82rem;
+    letter-spacing: 0.025em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding-top: 0.85rem;
+    padding-bottom: 0.85rem;
+    vertical-align: middle;
+}
+
+.btn {
+    border-radius: 0.45rem;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background-color: var(--app-primary);
+    border-color: var(--app-primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--app-primary-dark);
+    border-color: var(--app-primary-dark);
+}
+
+.btn-outline-primary {
+    color: var(--app-primary);
+    border-color: var(--app-primary);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+    background-color: var(--app-primary);
+    border-color: var(--app-primary);
+}
+
+.form-control,
+.form-select {
+    min-height: 42px;
+    border-color: #cbd5df;
+    border-radius: 0.45rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #78a5ca;
+    box-shadow: 0 0 0 0.2rem rgba(40, 93, 145, 0.14);
+}
+
+.form-label {
+    color: #415466;
+    font-weight: 600;
+}
+
+.alert {
+    border-radius: 0.5rem;
+}
+
+footer {
+    background: #ffffff;
+}
+
+@media (max-width: 767.98px) {
+    main.container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .navbar-brand {
+        max-width: 280px;
+        white-space: normal;
+    }
+}
